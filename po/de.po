@@ -1039,7 +1039,7 @@ msgstr "Kopieren"
 #. TRANSLATORS: Try to keep the next four strings at most 16 characters.
 #: src/global.c:884
 msgid "Case sensitive"
-msgstr "Groß/Klein"
+msgstr "GROẞ/klein"
 
 #: src/global.c:886
 msgid "Reg.expression"
@@ -2621,7 +2621,7 @@ msgstr "Heimatverzeichnis kann nicht gefunden werden! Autsch!"
 #. TRANSLATORS: The next four modify the search prompt.
 #: src/search.c:101
 msgid " [Case sensitive]"
-msgstr " [Groß/klein beachten]"
+msgstr " [GROẞ/klein beachten]"
 
 #: src/search.c:102
 msgid " [Reg.exp.]"
